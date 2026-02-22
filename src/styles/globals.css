@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 36 30% 97%;
+  --foreground: 210 22% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 210 22% 14%;
+  --primary: 14 86% 47%;
+  --primary-foreground: 40 100% 97%;
+  --muted: 33 33% 93%;
+  --muted-foreground: 210 14% 36%;
+  --border: 30 20% 85%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "IBM Plex Sans", "Avenir", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 166, 81, 0.18), transparent 32%),
+    radial-gradient(circle at 80% 0%, rgba(255, 119, 0, 0.08), transparent 34%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
